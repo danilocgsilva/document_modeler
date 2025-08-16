@@ -1,0 +1,19 @@
+{
+    "name": "danilocgsilva/document_modeler",
+    "description": "Creates a dpf, odf or docx file based on content",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Danilocgsilva\\DocumentModeler\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Danilo Silva",
+            "email": "contact@danilocgsilva.me"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}
